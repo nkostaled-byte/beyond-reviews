@@ -1,0 +1,8 @@
+{
+  "name": "Beyond Reviews",
+  "description": "A South African business review and customer intelligence platform helping consumers discover trustworthy local businesses and read transparent customer experiences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
